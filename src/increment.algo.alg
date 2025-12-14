@@ -1,0 +1,10 @@
+FONCTION_UTILISEES
+VARIABLES
+    n EST_DU_TYPE NOMBRE
+    resultat EST_DU_TYPE NOMBRE
+DEBUT_ALGORITHME
+     AFFICHER "Entrer un nombre"
+     LIRE n
+     resultat PREND_LA_VALEUR n + 1
+     AFFICHER resultat
+FIN_ALGORITHME
